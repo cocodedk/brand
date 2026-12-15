@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brand.cocode.dk/sitemap.xml
